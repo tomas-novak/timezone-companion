@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Link, useMatch } from "react-router-dom";
-import { ArrowLeft, Info, Moon, Sparkles, Sun } from "lucide-react";
+import { ArrowLeft, Info, Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
@@ -58,17 +58,13 @@ export function Header({
 
         {/* Controls */}
         <div className="ml-auto flex flex-wrap items-center justify-end gap-x-3 gap-y-2">
-          <Button asChild variant={onConcept ? "outline" : "default"} size="sm">
-            {onConcept ? (
+          {onConcept && (
+            <Button asChild variant="outline" size="sm">
               <Link to="/">
                 <ArrowLeft size={16} aria-hidden /> Back to clocks
               </Link>
-            ) : (
-              <Link to="/concept">
-                <Sparkles size={16} aria-hidden /> Feature concept
-              </Link>
-            )}
-          </Button>
+            </Button>
+          )}
           <div className="flex items-center gap-1">
             <label className="flex items-center gap-2 text-sm text-muted-foreground">
               My time zone
