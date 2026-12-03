@@ -33,7 +33,7 @@ const Index = () => {
 
       <main id="main" tabIndex={-1} className="flex-1 container scroll-mt-24 py-10 space-y-8 outline-none">
         <p className="text-muted-foreground">
-          Who can you reach right now? Live hours across Ooredoo markets, on Sunday–Thursday and Monday–Friday weeks.
+          Who can you reach right now? See the time and working hours in each city, for Sunday–Thursday and Monday–Friday work weeks.
         </p>
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
@@ -44,7 +44,7 @@ const Index = () => {
             </TabsTrigger>
             <TabsTrigger value="schedule" className="gap-2">
               <CalendarDays size={16} />
-              Schedule View
+              Compare hours
             </TabsTrigger>
           </TabsList>
 
